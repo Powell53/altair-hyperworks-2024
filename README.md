@@ -66,3 +66,4 @@ Yes. Launch HyperMesh from the Model ribbon tab, or open it as a separate module
 Altair, HyperWorks, HyperMesh, OptiStruct, AcuSolve and MotionSolve are trademarks of Altair Engineering Inc. This page is an independent quick-start reference for the 2024 Windows release and is not affiliated with or endorsed by Altair.
 
 <!-- m:0d133995a7 -->
+
